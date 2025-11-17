@@ -1,50 +1,114 @@
-# Welcome to your Expo app 👋
+📍 NearMe — React Native Location Finder App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+NearMe is a modern React Native application that helps users quickly discover nearby places using an interactive map, smart suggestions, and a clean, minimal UI.
+This project showcases skills in React Native, Expo, Maps, Animations, API integration, and mobile UI design.
 
-## Get started
+📺 Demo Video
 
-1. Install dependencies
+Watch the full demo of the NearMe app on YouTube:
+👉 YouTube Demo Video
 
-   ```bash
-   npm install
-   ```
+https://youtu.be/QL7D4mHEHRw
 
-2. Start the app
+🚀 Features
 
-   ```bash
-   npx expo start
-   ```
+🗺️ Interactive Map using Google Maps
 
-In the output, you'll find options to open the app in a
+📍 Real-time location detection
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+🔍 Search bar with smart filtering
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+⭐ Recommended places section
 
-## Get a fresh project
+📌 Clickable map markers
 
-When you're ready, run:
+📄 Place details popup with image, rating & description
 
-```bash
-npm run reset-project
-```
+🎨 Custom map styling (light mode)
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+🧭 Smooth animations for better UX
 
-## Learn more
+📱 Modern UI optimized for both Android & iOS
 
-To learn more about developing your project with Expo, look at the following resources:
+⚡ Fast and responsive, built with Expo
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
 
-## Join the community
+🛠️ Technologies Used
+Framework	React Native (Expo)
+Maps	react-native-maps
+State Management	useState, useEffect, useRef
+UI	Custom components, Animated API
+Location	expo-location
+Styling	StyleSheet + custom map style
+📂 Project Structure
+/nearme
+│── assets/
+│── components/
+│   ├── PlaceInfoPopup.js
+│   ├── SuggestPart.js
+│── data/
+│   ├── parkingLocations.js
+│── services/
+│   ├── nearestParking.js
+│── Homepage.js
+│── MapPage.js
+│── App.js
+│── package.json
 
-Join our community of developers creating universal apps.
+⚙️ Installation & Setup
+1️⃣ Clone the repo
+git clone https://github.com/YOUR_USERNAME/nearme.git
+cd nearme
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+2️⃣ Install dependencies
+npm install
+
+3️⃣ Start the app
+expo start
+
+
+Scan the QR code with your phone — app runs instantly.
+
+🧩 Environment
+
+Make sure to add your Google Maps API key inside app.json:
+
+"android": {
+  "config": {
+    "googleMaps": {
+      "apiKey": "YOUR_API_KEY"
+    }
+  }
+},
+"ios": {
+  "config": {
+    "googleMapsApiKey": "YOUR_API_KEY"
+  }
+}
+
+🧠 What I Learned
+
+This project helped me learn:
+
+Implementing maps in React Native
+
+Working with user location & permissions
+
+Creating reusable UI components
+
+Managing animations manually
+
+Designing clean UI/UX
+
+Handling data from custom APIs
+
+💬 Contact
+
+If you want to discuss or collaborate:
+📧 ali.ranjbar@example.com
+ali123ranjbar456@gmail.com
+🐙 GitHub: https://github.com/notaliranjbar
+
+⭐ Support
+
+If you like this project, please star the repo to support it!
